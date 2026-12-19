@@ -1,0 +1,1 @@
+{"profile": "strict", "host": "edge", "handshake_ms": 4.789, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 91.501}

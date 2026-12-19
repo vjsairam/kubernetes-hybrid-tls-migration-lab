@@ -1,0 +1,17 @@
+{"profile": "default", "host": "edge", "handshake_ms": 3.773, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 33.726}
+{"profile": "default", "host": "edge", "handshake_ms": 3.999, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 7.157}
+{"profile": "default", "host": "edge", "handshake_ms": 3.92, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 6.46}
+{"profile": "default", "host": "edge", "handshake_ms": 3.79, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 7.159}
+{"profile": "default", "host": "edge", "handshake_ms": 8.118, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 12.064}
+{"profile": "default", "host": "edge", "handshake_ms": 5.931, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 12.103}
+{"profile": "default", "host": "edge", "handshake_ms": 3.71, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 8.118}
+{"profile": "default", "host": "edge", "handshake_ms": 8.399, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 12.874}
+{"profile": "default", "host": "edge", "handshake_ms": 11.606, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 20.526}
+{"profile": "default", "host": "edge", "handshake_ms": 7.594, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 10.823}
+{"profile": "default", "host": "edge", "handshake_ms": 6.211, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 11.546}
+{"profile": "default", "host": "edge", "handshake_ms": 6.159, "tls": "TLSv1.3", "status": 200, "group": "X25519MLKEM768", "slot": "candidate", "body_ok": true, "total_ms": 12.856}
+{"profile": "default", "host": "edge", "handshake_ms": 5.525, "tls": "TLSv1.3", "status": 200, "group": "X25519", "slot": "baseline", "body_ok": true, "total_ms": 10.749}
+{"profile": "default", "host": "edge", "handshake_ms": 5.13, "tls": "TLSv1.3", "status": 200, "group": "X25519", "slot": "baseline", "body_ok": true, "total_ms": 9.82}
+{"profile": "default", "host": "edge", "handshake_ms": 7.49, "tls": "TLSv1.3", "status": 200, "group": "X25519", "slot": "baseline", "body_ok": true, "total_ms": 22.791}
+{"profile": "default", "host": "edge", "handshake_ms": 11.26, "tls": "TLSv1.3", "status": 200, "group": "X25519", "slot": "baseline", "body_ok": true, "total_ms": 21.921}
+{"profile": "default", "host": "edge", "handshake_ms": 4.383, "tls": "TLSv1.3", "status": 200, "group": "X25519", "slot": "baseline", "body_ok": true, "total_ms": 14.952}

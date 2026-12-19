@@ -1,0 +1,4 @@
+active: baseline
+images:
+  gateway: hybrid-lab/nginx:11d27468bdce
+  python: hybrid-lab/python:6570ae0ce193

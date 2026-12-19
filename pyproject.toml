@@ -1,0 +1,6 @@
+[project]
+name = "kubernetes-hybrid-tls-migration-lab"
+version = "0.1.0"
+description = "Local Kubernetes rehearsal for hybrid TLS gateway migration"
+requires-python = ">=3.10"
+dependencies = []

@@ -1,0 +1,243 @@
+{
+  "samples_per_profile": 200,
+  "matrix": [
+    {
+      "phase": "baseline",
+      "profile": "classical",
+      "slot": "baseline",
+      "group": "X25519",
+      "successes": 200,
+      "handshake_ms_p50": 3.259,
+      "handshake_ms_p95": 4.55,
+      "handshake_ms_p99": 5.992,
+      "total_ms_p50": 6.288,
+      "total_ms_p95": 9.293,
+      "total_ms_p99": 11.182
+    },
+    {
+      "phase": "baseline",
+      "profile": "default",
+      "slot": "baseline",
+      "group": "X25519",
+      "successes": 200,
+      "handshake_ms_p50": 3.523,
+      "handshake_ms_p95": 4.998,
+      "handshake_ms_p99": 6.839,
+      "total_ms_p50": 6.593,
+      "total_ms_p95": 9.292,
+      "total_ms_p99": 12.729
+    },
+    {
+      "phase": "canary",
+      "profile": "classical",
+      "slot": "baseline",
+      "group": "X25519",
+      "successes": 180,
+      "handshake_ms_p50": 3.356,
+      "handshake_ms_p95": 5.107,
+      "handshake_ms_p99": 7.363,
+      "total_ms_p50": 6.713,
+      "total_ms_p95": 10.101,
+      "total_ms_p99": 12.258
+    },
+    {
+      "phase": "canary",
+      "profile": "classical",
+      "slot": "candidate",
+      "group": "X25519",
+      "successes": 20,
+      "handshake_ms_p50": 3.426,
+      "handshake_ms_p95": 4.866,
+      "handshake_ms_p99": 5.668,
+      "total_ms_p50": 7.65,
+      "total_ms_p95": 9.506,
+      "total_ms_p99": 13.901
+    },
+    {
+      "phase": "canary",
+      "profile": "default",
+      "slot": "baseline",
+      "group": "X25519",
+      "successes": 180,
+      "handshake_ms_p50": 3.957,
+      "handshake_ms_p95": 6.241,
+      "handshake_ms_p99": 10.86,
+      "total_ms_p50": 7.236,
+      "total_ms_p95": 11.521,
+      "total_ms_p99": 15.091
+    },
+    {
+      "phase": "canary",
+      "profile": "default",
+      "slot": "candidate",
+      "group": "X25519MLKEM768",
+      "successes": 20,
+      "handshake_ms_p50": 4.571,
+      "handshake_ms_p95": 6.825,
+      "handshake_ms_p99": 6.972,
+      "total_ms_p50": 7.83,
+      "total_ms_p95": 11.106,
+      "total_ms_p99": 49.649
+    },
+    {
+      "phase": "promoted",
+      "profile": "classical",
+      "slot": "candidate",
+      "group": "X25519",
+      "successes": 200,
+      "handshake_ms_p50": 3.19,
+      "handshake_ms_p95": 5.199,
+      "handshake_ms_p99": 6.699,
+      "total_ms_p50": 6.436,
+      "total_ms_p95": 10.682,
+      "total_ms_p99": 13.221
+    },
+    {
+      "phase": "promoted",
+      "profile": "default",
+      "slot": "candidate",
+      "group": "X25519MLKEM768",
+      "successes": 200,
+      "handshake_ms_p50": 3.958,
+      "handshake_ms_p95": 6.077,
+      "handshake_ms_p99": 7.999,
+      "total_ms_p50": 7.104,
+      "total_ms_p95": 11.634,
+      "total_ms_p99": 20.687
+    },
+    {
+      "phase": "recovered",
+      "profile": "classical",
+      "slot": "baseline",
+      "group": "X25519",
+      "successes": 200,
+      "handshake_ms_p50": 3.56,
+      "handshake_ms_p95": 6.272,
+      "handshake_ms_p99": 8.155,
+      "total_ms_p50": 7.101,
+      "total_ms_p95": 12.742,
+      "total_ms_p99": 15.613
+    },
+    {
+      "phase": "recovered",
+      "profile": "default",
+      "slot": "baseline",
+      "group": "X25519",
+      "successes": 200,
+      "handshake_ms_p50": 3.975,
+      "handshake_ms_p95": 6.599,
+      "handshake_ms_p99": 9.364,
+      "total_ms_p50": 7.566,
+      "total_ms_p95": 14.026,
+      "total_ms_p99": 18.523
+    }
+  ],
+  "health": {
+    "baseline": {
+      "app": [
+        true,
+        0
+      ],
+      "baseline": [
+        true,
+        0
+      ],
+      "candidate": [
+        true,
+        0
+      ],
+      "probe": [
+        true,
+        0
+      ]
+    },
+    "canary": {
+      "app": [
+        true,
+        0
+      ],
+      "baseline": [
+        true,
+        0
+      ],
+      "candidate": [
+        true,
+        0
+      ],
+      "probe": [
+        true,
+        0
+      ]
+    },
+    "promoted": {
+      "app": [
+        true,
+        0
+      ],
+      "baseline": [
+        true,
+        0
+      ],
+      "candidate": [
+        true,
+        0
+      ],
+      "probe": [
+        true,
+        0
+      ]
+    },
+    "recovered": {
+      "app": [
+        true,
+        0
+      ],
+      "baseline": [
+        true,
+        0
+      ],
+      "candidate": [
+        true,
+        0
+      ],
+      "probe": [
+        true,
+        0
+      ]
+    }
+  },
+  "transitions": {
+    "candidate": {
+      "seconds": 1.163,
+      "requests": 24
+    },
+    "baseline": {
+      "seconds": 0.755,
+      "requests": 17
+    }
+  },
+  "started": "2026-12-19T16:12:47.132000+00:00",
+  "passed": true,
+  "kubernetes": "v1.35.8",
+  "helm": "v3.21.4+g813176c",
+  "kind": "kind v0.33.0 go1.26.7 linux/amd64",
+  "client": "3.14.11 OpenSSL 3.5.10 1 Dec 2026",
+  "gateway": "nginx version: nginx/1.30.9\nbuilt by gcc 15.2.0 (Alpine 15.2.0) \nbuilt with OpenSSL 3.5.9 29 Sep 2026 (running with OpenSSL 3.5.10 1 Dec 2026)",
+  "strict-baseline": {
+    "profile": "strict",
+    "host": "edge",
+    "error": "SSLV3_ALERT_HANDSHAKE_FAILURE",
+    "total_ms": 84.827
+  },
+  "strict-candidate": {
+    "profile": "strict",
+    "host": "edge",
+    "handshake_ms": 4.789,
+    "tls": "TLSv1.3",
+    "status": 200,
+    "group": "X25519MLKEM768",
+    "slot": "candidate",
+    "body_ok": true,
+    "total_ms": 91.501
+  }
+}

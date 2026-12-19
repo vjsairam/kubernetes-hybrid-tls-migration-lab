@@ -1,0 +1,77 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: app
+spec:
+  selector: {role: app}
+  ports:
+    - {port: 8080, targetPort: 8080}
+{{- range $role := list "app" "probe" }}
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ $role }}
+data:
+  {{- if eq $role "probe" }}
+  strict.cnf: |
+    openssl_conf = init
+    config_diagnostics = 1
+    [init]
+    ssl_conf = tls
+    [tls]
+    system_default = policy
+    [policy]
+    Groups = X25519MLKEM768
+  {{- end }}
+  main.py: |
+{{ $.Files.Get (printf "%s.py" $role) | indent 4 }}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ $role }}
+spec:
+  selector:
+    matchLabels: {role: {{ $role }}}
+  template:
+    metadata:
+      labels: {role: {{ $role }}}
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: {{ $role }}
+          image: {{ $.Values.images.python }}
+          imagePullPolicy: Never
+          {{- if eq $role "app" }}
+          command: ["python", "/code/main.py"]
+          readinessProbe:
+            httpGet: {port: 8080, path: /health}
+            periodSeconds: 2
+          {{- else }}
+          command: ["sleep", "infinity"]
+          {{- end }}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          resources:
+            requests: {cpu: 20m, memory: 32Mi}
+            limits: {cpu: 500m, memory: 96Mi}
+          volumeMounts:
+            - {name: code, mountPath: /code, readOnly: true}
+            {{- if eq $role "probe" }}
+            - {name: trust, mountPath: /trust, readOnly: true}
+            {{- end }}
+      volumes:
+        - name: code
+          configMap: {name: {{ $role }}}
+        {{- if eq $role "probe" }}
+        - name: trust
+          configMap: {name: lab-trust}
+        {{- end }}
+{{- end }}
